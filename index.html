@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forest Fire Detection AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🔥 FireWatch AI</h1>
+        <p>Forest Fire and Smoke Detection System</p>
+    </header>
+
+    <main>
+        <section class="container">
+            <h2>Detect Forest Fire</h2>
+            <p>Upload a forest image to identify fire, smoke or normal forest conditions.</p>
+
+            <input type="file" id="imageUpload" accept="image/*">
+
+            <div>
+                <img id="preview" alt="Image Preview">
+            </div>
+
+            <button id="predictBtn" disabled>Analyze Image</button>
+
+            <div id="result">
+                <h3>Detection Result</h3>
+                <p id="prediction">Upload an image to begin.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>FireWatch AI | Machine Learning Project</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest/dist/tf.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@latest/dist/teachablemachine-image.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
